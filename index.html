@@ -27,9 +27,10 @@
       color: #fff;
       text-align: center;
       box-shadow: 0 15px 50px rgba(0,0,0,0.35);
+      animation: pop .25s ease-out;
     }
     .hero {
-      background-image: url("https://images.unsplash.com/photo-1542044801-7d1b02d0926c?w=1600");
+      background-image: url("images/banner.png"); /* 👈 đổi thành tên ảnh bạn upload */
       background-size: cover;
       background-position: center;
       height: 190px;
@@ -78,22 +79,16 @@
       border-radius: 999px;
       text-decoration: none;
       box-shadow: 0 8px 25px rgba(255, 99, 71, 0.4);
-      transition: transform .15s ease-out;
-    }
-    .btn:active {
-      transform: scale(.97);
     }
     .footer {
       margin-top: 14px;
       font-size: 11px;
       opacity: .6;
     }
-    /* animation little */
     @keyframes pop {
       from { transform: scale(.6); opacity: 0; }
       to { transform: scale(1); opacity: 1; }
     }
-    .card { animation: pop .25s ease-out; }
   </style>
 </head>
 <body>
@@ -102,10 +97,11 @@
     <div class="content">
       <div class="badge">🎉 Chúc mừng</div>
       <h1>Happy Graduation, Linh! 🥳</h1>
-      <p>Chúc bạn luôn chill, luôn vui và mở thêm nhiều achievements mới trong mùa này nha 🫶</p>
-      <a class="btn" href="https://chat.openai.com" target="_blank" rel="noreferrer">Nhấn để nhận quà 💌</a>
-      <div class="footer">– Gửi bởi: <b>một người dễ thương</b></div>
+      <p>Chúc bạn luôn chill, luôn vui và mở thêm nhiều achievements mới nha 🫶</p>
+      <a class="btn" href="https://example.com" target="_blank" rel="noreferrer">Nhận quà 💌</a>
+      <div class="footer">– Gửi bởi: <b>bạn dễ thương</b></div>
     </div>
   </div>
 </body>
 </html>
+
